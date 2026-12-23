@@ -12,8 +12,8 @@ Website thương mại điện tử kinh doanh laptop, PC và phụ kiện công
   - Nguyễn Thành Long_c1240152
 
 ## Trải nghiệm trực tiếp (Demo Online)
-- **Trang khách hàng (Front Office):** http://byethost7.com](http://pclapstore.byethost7.com/
-- **Trang quản trị (Back Office):** http://byethost7.com](http://pclapstore.byethost7.com/adminn/
+- **Trang khách hàng (Front Office):** http://pclapstore.byethost7.com
+- **Trang quản trị (Back Office):** http://pclapstore.byethost7.com/adminn
   - **Email:** longthanh032020@gmail.com
   - **Mật khẩu:** Nguyenthanhlong
 
