@@ -18,7 +18,7 @@ Website thương mại điện tử kinh doanh laptop, PC và phụ kiện công
   - **Mật khẩu:** Nguyenthanhlong
 
 ## Thành phần lưu trữ
-- **Mã nguồn website:** Toàn bộ thư mục mã nguồn PrestaShop được lưu trữ trong repository này.
+- **Mã nguồn website:** Toàn bộ thư mục mã nguồn PrestaShop (đang cập nhật)
 - **Cơ sở dữ liệu:** File sao lưu database định dạng `.sql`
 - **Sơ đồ UML:** gồm các sơ đồ usecase, sơ đồ lớp, sơ đồ tuần tự và sơ đồ ERD.
 - **Business-plan:** Nơi chứa kế hoạch 6 tháng.
